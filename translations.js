@@ -10,31 +10,30 @@ const translations = {
         nav_contact: "تواصل معي",
         
         // Hero Section
-        hero_title: "بلال ياسر",
-        hero_subtitle: "مصمم جرافيك مستقل، أصنع هويات بصرية جذابة توصل رسالة مشروعك بوضوح.",
+        hero_title: "د. سارة الوكيل",
+        hero_subtitle: "بساعد شركتك تبني وتطوّر قسم مبيعات قوي يحقق أرقام حقيقية وينمّي البزنس بثقة واستمرار",
         hero_cta: "شاهد أعمالي",
         
         // About Section
         about_title: "مين أنا؟",
-        about_text1: "أنا بلال ياسر، مصمم جرافيك متخصص في تصميمات السوشيال ميديا والهوية البصرية.",
-        about_text2: "بحب أقدّم تصميم بسيط وفكرته واضحة، يوصل الرسالة من أول نظرة.",
-        about_text3: "اشتغلت مع عملاء من مصر وكمان في السوق الخليجي، وده ساعدني أفهم أكتر اختلاف الذوق وطبيعة الجمهور هناك.",
-        about_text4: "بشوف إن التصميم مش مجرد شكل، لكنه وسيلة توصل الفكرة وتسيب انطباع مميز عن البراند.",
+        about_text1: "أنا د.سارة الوكيل، مطوّرة مبيعات ومدربة، بساعد الشركات والمصانع في إنشاء وتطوير أقسام المبيعات ووضع خطط وحلول عملية لمشكلات البيع، علشان نضمن نمو واستقرار الأداء البيعي.",
+        about_text2: "بؤمن إن نجاح المبيعات بيبدأ من قوة الفريق، علشان كده شغلي بيركّز على تأهيل أفراد التيم من أول أقل فرد فيه لحد ما يبقوا أبطال مبيعات بيحققوا أرقام قياسية في وقت قصير.",
+        about_text3: "من خلال شغلي في مختلف المجالات والبلدان اكتشفت فين الثغرات اللي بتوقع المبيعات ومتخليهاش مستقره",
+        about_text4: "رؤيتي عن البيع انه مش مجرد كلام أو أساليب إقناع، لكنه قناعة حقيقية بالمنتج وبناء ثقة وولاء طويل المدى مع العميل.",
         
         // Achievements Section
         achievements_title: "إنجازاتي بالأرقام",
-        achievements_experience: "سنوات خبرة",
-        achievements_clients: "عميل راضٍ",
-        achievements_projects: "مشروع مكتمل",
-        achievements_satisfaction: "رضا العملاء",
+        achievements_clients: "شركة ومصنع",
+        achievements_projects: "موظف مبيعات تم تدريبهم",
+        achievements_satisfaction: "% رضا العملاء",
         
         // Skills Section
-        skills_title: "البرامج التي أتقنها",
-        skills_subtitle: "أدوات احترافية لتحويل أفكارك إلى تصاميم مميزة",
+        skills_title: "مجالات الخبرة",
+        skills_subtitle: "خبرات متخصصة في تطوير وإدارة أقسام المبيعات",
         
         // Services Section
         services_title: "خدماتي",
-        services_subtitle: "بقدّم حلول تصميم تساعد البراند بتاعك يبان بشكل احترافي ويعبّر عن فكرته بوضوح",
+        services_subtitle: "بقدم حلول تطور من البزنس الخاص بيك وترفع من كفائة التيم وتزود مبيعاتك",
         
         service_social_title: "تصميم سوشيال ميديا",
         service_social_desc: "بوستات – ستوريات – كرياتيف لحملاتك الإعلانية.",
@@ -50,12 +49,12 @@ const translations = {
         
         // Why Me Section
         why_me_title: "ليه تختارني؟",
-        why_me_subtitle: "أسباب تخليك تثق في خبرتي",
-        why_me_point1: "تصميمات مخصصة لهدف مشروعك مش مجرد شكل حلو.",
-        why_me_point2: "خبرة حقيقية في البراندينج والسوشيال ميديا.",
-        why_me_point3: "مرونة في التعديلات والتسليم في الميعاد.",
-        why_me_point4: "تسليم ملفات جاهزة للطباعة أو للنشر مباشرة.",
-        why_me_point5: "تواصل سهل وسريع طول فترة الشغل.",
+        why_me_subtitle: "Dr. Sarah Al-Wakeel",
+        why_me_point1: "خبرة عملية حقيقية في بناء وتطوير أقسام المبيعات من الصفر",
+        why_me_point2: "حلول عملية مجرّبة ومثبت نجاحها في أسواق مختلفة",
+        why_me_point3: "متابعة شخصية ودعم مستمر لفريقك حتى تحقيق النتائج",
+        why_me_point4: "تسليم أنظمة CRM متكاملة مع تدريب عملي للفريق",
+        why_me_point5: "فهم عميق لتحديات المبيعات في السوق المصري والخليجي",
         
         reason_experience_title: "خبرة واسعة",
         reason_experience_desc: "4 سنوات من الخبرة في مجال التصميم مع أكثر من 100 مشروع ناجح",
@@ -76,8 +75,8 @@ const translations = {
         reason_communication_desc: "تواصل مباشر وواضح طوال فترة العمل على مشروعك",
         
         // Portfolio Section
-        portfolio_title: "معرض الأعمال",
-        portfolio_subtitle: "المعرض بيتحدث باستمرار بيضم شغلي في البراندينج، السوشيال ميديا، والتصميمات الطباعية.",
+        portfolio_title: "قصص النجاح",
+        portfolio_subtitle: "شركات ومصانع حققت نتائج حقيقية وأرقام قياسية في مبيعاتها بعد العمل معي",
         portfolio_view_more: "عرض كل المشاريع",
         
         // Projects Page
@@ -247,9 +246,9 @@ function updatePageContent(lang) {
     
     // Update title
     if (window.location.pathname.includes('projects.html')) {
-        document.title = lang === 'ar' ? 'بلال ياسر - معرض الأعمال' : 'Belal Yasser - Portfolio';
+        document.title = lang === 'ar' ? 'د. سارة الوكيل - قصص النجاح' : 'Dr. Sarah Al-Wakeel - Success Stories';
     } else {
-        document.title = lang === 'ar' ? 'بلال ياسر – مصمم جرافيك مستقل' : 'Belal Yasser - Freelance Graphic Designer';
+        document.title = lang === 'ar' ? 'د. سارة الوكيل - خبيرة تطوير المبيعات' : 'Dr. Sarah Al-Wakeel - Sales Development Expert';
     }
 }
 

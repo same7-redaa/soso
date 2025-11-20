@@ -177,6 +177,7 @@ body::after {
     height: auto;
     margin-bottom: 30px;
     animation: logoFloat 2s ease-in-out infinite;
+    border-radius: 15px;
 }
 
 @keyframes logoFloat {
@@ -241,13 +242,13 @@ body::after {
 }
 
 .hero-adobe-icons .adobe-icon:nth-child(1)::before {
-    content: '';
+    content: '\f201';
     position: absolute;
-    width: 100%;
-    height: 100%;
-    background: url('https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg') no-repeat center;
-    background-size: contain;
-    filter: drop-shadow(0 0 15px rgba(49, 168, 255, 0.6));
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    font-size: 50px;
+    color: #ff5722;
+    filter: drop-shadow(0 0 15px rgba(255, 87, 34, 0.6));
 }
 
 /* Illustrator Icon */
@@ -262,13 +263,13 @@ body::after {
 }
 
 .hero-adobe-icons .adobe-icon:nth-child(2)::before {
-    content: '';
+    content: '\f0c0';
     position: absolute;
-    width: 100%;
-    height: 100%;
-    background: url('https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg') no-repeat center;
-    background-size: contain;
-    filter: drop-shadow(0 0 15px rgba(255, 154, 0, 0.6));
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    font-size: 50px;
+    color: #ff5722;
+    filter: drop-shadow(0 0 15px rgba(255, 87, 34, 0.6));
 }
 
 /* InDesign Icon */
@@ -283,13 +284,13 @@ body::after {
 }
 
 .hero-adobe-icons .adobe-icon:nth-child(3)::before {
-    content: '';
+    content: '\f140';
     position: absolute;
-    width: 100%;
-    height: 100%;
-    background: url('https://upload.wikimedia.org/wikipedia/commons/4/48/Adobe_InDesign_CC_icon.svg') no-repeat center;
-    background-size: contain;
-    filter: drop-shadow(0 0 15px rgba(255, 61, 127, 0.6));
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    font-size: 50px;
+    color: #ff5722;
+    filter: drop-shadow(0 0 15px rgba(255, 87, 34, 0.6));
 }
 
 /* After Effects Icon */
@@ -304,13 +305,13 @@ body::after {
 }
 
 .hero-adobe-icons .adobe-icon:nth-child(4)::before {
-    content: '';
+    content: '\f2b5';
     position: absolute;
-    width: 100%;
-    height: 100%;
-    background: url('https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg') no-repeat center;
-    background-size: contain;
-    filter: drop-shadow(0 0 15px rgba(153, 153, 255, 0.6));
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    font-size: 50px;
+    color: #ff5722;
+    filter: drop-shadow(0 0 15px rgba(255, 87, 34, 0.6));
 }
 
 /* Premiere Pro Icon */
@@ -325,13 +326,13 @@ body::after {
 }
 
 .hero-adobe-icons .adobe-icon:nth-child(5)::before {
-    content: '';
+    content: '\f091';
     position: absolute;
-    width: 100%;
-    height: 100%;
-    background: url('https://upload.wikimedia.org/wikipedia/commons/4/40/Adobe_Premiere_Pro_CC_icon.svg') no-repeat center;
-    background-size: contain;
-    filter: drop-shadow(0 0 15px rgba(153, 153, 255, 0.6));
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    font-size: 50px;
+    color: #ff5722;
+    filter: drop-shadow(0 0 15px rgba(255, 87, 34, 0.6));
 }
 
 /* XD Icon */
@@ -346,13 +347,13 @@ body::after {
 }
 
 .hero-adobe-icons .adobe-icon:nth-child(6)::before {
-    content: '';
+    content: '\f0b1';
     position: absolute;
-    width: 100%;
-    height: 100%;
-    background: url('https://upload.wikimedia.org/wikipedia/commons/c/c2/Adobe_XD_CC_icon.svg') no-repeat center;
-    background-size: contain;
-    filter: drop-shadow(0 0 15px rgba(255, 97, 246, 0.6));
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    font-size: 50px;
+    color: #ff5722;
+    filter: drop-shadow(0 0 15px rgba(255, 87, 34, 0.6));
 }
 
 /* Optimized Float Animations */
@@ -546,6 +547,7 @@ p {
     height: 50px;
     width: auto;
     transition: transform 0.3s ease;
+    border-radius: 10px;
 }
 
 .logo:hover img {
@@ -892,7 +894,7 @@ p {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
     max-width: 1200px;
     margin: 0 auto;
@@ -918,12 +920,16 @@ p {
 }
 
 .skill-icon {
-    width: 100px;
-    height: 100px;
+    width: 150px;
+    height: 150px;
     margin: 0 auto 25px;
     display: flex;
     align-items: center;
     justify-content: center;
+    font-size: 4rem;
+    color: #ff5722;
+    text-shadow: 0 0 8px #ff5722, 0 0 12px #ff5722;
+    transition: all 0.3s ease;
 }
 
 .skill-icon img {
@@ -938,10 +944,14 @@ p {
     transform: scale(1.1);
 }
 
+.skill-card:hover .skill-icon {
+    text-shadow: 0 0 12px #ff5722, 0 0 20px #ff5722, 0 0 28px #ff5722;
+}
+
 .skill-card h3 {
     color: var(--text-light);
     margin-bottom: 20px;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
 }
 
 .skill-bar {
@@ -1026,6 +1036,134 @@ p {
     color: var(--text-muted);
     font-size: 1rem;
     line-height: 1.6;
+}
+
+/* Steps Section */
+.steps {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 30px;
+    padding: 80px 40px;
+    margin: 0 2rem 4rem 2rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.7);
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.step-card {
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.7);
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    background: rgba(0, 0, 0, 0.6);
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.7);
+}
+
+.step-number {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #ff5722, #ff7043);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: white;
+    margin: 0 auto 20px;
+    box-shadow: 0 8px 25px rgba(255, 87, 34, 0.4);
+}
+
+.step-card h3 {
+    color: var(--text-light);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.step-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Clients Section */
+.clients {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 30px;
+    padding: 80px 40px;
+    margin: 0 2rem 4rem 2rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+    position: relative;
+}
+
+.clients-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+    justify-items: center;
+}
+
+.client-logo {
+    width: 200px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    transition: all 0.3s ease;
+    animation: glowPulse 2s ease-in-out infinite;
+    margin: 0 auto;
+}
+
+.client-logo:hover {
+    background: rgba(0, 0, 0, 0.5);
+    border-color: rgba(255, 87, 34, 0.4);
+    transform: scale(0.95);
+    box-shadow: 0 0 40px rgba(255, 87, 34, 0.8), inset 0 0 20px rgba(255, 87, 34, 0.3);
+}
+
+.client-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.client-logo:hover img {
+    opacity: 1;
+}
+
+@keyframes glowPulse {
+    0%, 100% {
+        box-shadow: 0 0 10px rgba(255, 87, 34, 0.2);
+    }
+    50% {
+        box-shadow: 0 0 30px rgba(255, 87, 34, 0.6), 0 0 50px rgba(255, 87, 34, 0.4);
+    }
 }
 
 /* Why Me Section - OPTIMIZED */
@@ -1145,7 +1283,6 @@ p {
     position: absolute;
     cursor: pointer;
     transition: all 0.4s ease;
-    background: #000;
 }
 
 .slider-item:nth-child(1) {
@@ -1168,12 +1305,9 @@ p {
 
 .slider-item:hover {
     z-index: 10;
-    transform: translateY(-15px) scale(1.05) rotate(0deg) !important;
-    box-shadow: 0 20px 60px rgba(255, 87, 34, 0.5);
 }
 
 .slider-item:nth-child(2):hover {
-    transform: translateX(-50%) translateY(-15px) scale(1.05);
 }
 
 .slider-item img {
@@ -1185,7 +1319,6 @@ p {
 }
 
 .slider-item:hover img {
-    transform: scale(1.1);
 }
 
 /* Pulsing Animation with Glow and Tilt */
@@ -1586,6 +1719,23 @@ p {
     .portfolio .portfolio-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 1rem;
+    }
+    
+    /* Steps Responsive */
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Clients Responsive */
+    .clients-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+        max-width: 100%;
+    }
+    
+    .client-logo {
+        width: 100%;
+        height: 80px;
     }
 }
 
@@ -2414,6 +2564,61 @@ html[lang="en"] .why-me-content {
         top: 50%;
         transform: translateY(-50%);
         z-index: 1001;
+    }
+    
+    /* Steps Mobile */
+    .steps {
+        padding: 40px 20px;
+    }
+    
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .step-card {
+        padding: 25px;
+    }
+    
+    .step-number {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
+    
+    .step-card h3 {
+        font-size: 1.1rem;
+    }
+    
+    .step-card p {
+        font-size: 0.9rem;
+    }
+    
+    /* Clients Mobile */
+    .clients {
+        padding: 40px 20px;
+    }
+    
+    .client-logo {
+        flex: 0 0 120px;
+        height: 70px;
+    }
+    
+    /* Clients Mobile */
+    .clients {
+        padding: 40px 20px;
+    }
+    
+    .clients-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        max-width: 100%;
+    }
+    
+    .client-logo {
+        width: 100%;
+        height: 70px;
+        font-size: 0.8rem;
     }
     
     /* إخفاء زر اللغة من القائمة الجانبية */

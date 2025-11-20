@@ -1,5 +1,5 @@
-// Firebase Import
-import { db, collection, getDocs, query, where, orderBy } from './firebase-config.js';
+// Firebase Import - Disabled
+// import { db, collection, getDocs, query, where, orderBy } from './firebase-config.js';
 
 // Language toggle function
 window.toggleLanguage = function() {
@@ -156,26 +156,29 @@ document.addEventListener('DOMContentLoaded', () => {
         sliderTrack.innerHTML = '<p style="text-align: center; width: 100%; color: var(--text-light); padding: 50px;">جاري تحميل المشاريع المميزة...</p>';
 
         try {
-            // Load featured projects from Firebase
-            const q = query(
-                collection(db, 'images'),
-                where('isFeaturedProject', '==', true)
-            );
-            
-            const snapshot = await getDocs(q);
-            featuredProjects = snapshot.docs.map(doc => ({
-                id: doc.id,
-                image_url: doc.data().url,
-                name: doc.data().name || ''
-            }));
+            // Use static featured projects instead of Firebase
+            featuredProjects = [
+                {
+                    id: '1',
+                    image_url: 'https://via.placeholder.com/350x400?text=Project+1',
+                    name: 'مشروع 1'
+                },
+                {
+                    id: '2',
+                    image_url: 'https://via.placeholder.com/350x400?text=Project+2',
+                    name: 'مشروع 2'
+                },
+                {
+                    id: '3',
+                    image_url: 'https://via.placeholder.com/350x400?text=Project+3',
+                    name: 'مشروع 3'
+                }
+            ];
 
             if (featuredProjects.length === 0) {
                 sliderTrack.innerHTML = '<p style="text-align: center; width: 100%;">لا توجد مشاريع مميزة لعرضها حالياً.</p>';
                 return;
             }
-
-            // Show only first 3 projects
-            featuredProjects = featuredProjects.slice(0, 3);
 
             renderSlider();
             
